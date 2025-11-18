@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="author" content="Helios Barrera Hernández" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <title>Calculadora básica | R4. Crear una calculadora con JavaScript</title>
+</head>
+
+<body>
+  <h1 class="title">Calculadora básica</h1>
+  <article class="calculator">
+    <input type="text" id="display" placeholder="0.00" disabled />
+    <div class="buttons">
+      <div class="row">
+        <button class="calculator-btn" data-value="7">7</button>
+        <button class="calculator-btn" data-value="8">8</button>
+        <button class="calculator-btn" data-value="9">9</button>
+        <button class="calculator-btn operation-btn" data-value="/">/</button>
+      </div>
+      <div class="row">
+        <button class="calculator-btn" data-value="4">4</button>
+        <button class="calculator-btn" data-value="5">5</button>
+        <button class="calculator-btn" data-value="6">6</button>
+        <button class="calculator-btn operation-btn" data-value="*">x</button>
+      </div>
+      <div class="row">
+        <button class="calculator-btn" data-value="1">1</button>
+        <button class="calculator-btn" data-value="2">2</button>
+        <button class="calculator-btn" data-value="3">3</button>
+        <button class="calculator-btn operation-btn" data-value="-">-</button>
+      </div>
+      <div class="row">
+        <button class="calculator-btn" data-value="0">0</button>
+        <button class="calculator-btn" data-value=".">.</button>
+        <button class="calculator-btn operation-btn" data-value="+">+</button>
+        <button class="calculator-btn operation-btn" data-value="=" id="equals">=</button>
+      </div>
+      <div class="row">
+        <button id="clear-button" class="calculator-btn" data-value="clear">Limpiar</button>
+      </div>
+    </div>
+  </article>
+  <script src="./script.js"></script>
+</body>
+
+</html>
