@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background-color: #1b1b32;
+  --primary-color: #99c9ff;
+  --button-color: #00471b;
+  --clear-button-color: #ff3300;
+  --text-color: #ffffff;
+  --border-button-color: #003311;
+}
+
+body { /* Selector elemento (cumpliendo con rúbrica) */
+  font-family: Lato, sans-serif;  
+  background-color: var(--background-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem;
+}
+
+.title { /* Selector de clase (cumpliendo con rúbrica) */
+  color: var(--text-color);
+  margin-bottom: 20px;
+}
+
+.calculator {
+  background-color: var(--primary-color);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+#display {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-size: 2rem;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: right;
+  min-width: 260px;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 500;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+
+.calculator-btn {
+  background-color: var(--background-color);
+  border: none;
+  color: var(--text-color);
+  flex: 1;
+  margin: 5px;
+  font-size: 1.5rem;
+  padding: 15px;
+  font-weight: 1.2rem;
+  border: 1px solid var(--border-button-color);
+  border-radius: 0.4rem;
+}
+
+.row { /* Selector de clase (cumpliendo con rúbrica) */
+  display: flex;
+  margin-bottom: 10px;
+  flex: 1;
+}
+
+button {
+  cursor: pointer;
+  &:active {
+    transform: scale(0.99);
+  }
+}
+
+#clear-button { /* Selector de ID (cumpliendo con rúbrica) */
+  background-color: var(--clear-button-color);
+  color: var(--text-color);
+  border: none;
+  padding: 15px;
+  margin: 5px;
+  flex: 1;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;  
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #ce2c04;
+  }
+}
+
+.operation-btn {
+  background-color: var(--button-color);
+}
